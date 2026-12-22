@@ -7,6 +7,7 @@
   --accent: #6b4f3a;
   --accent-hover: #3f2d20;
   --selection: #d8c3a5;
+  --line: rgba(58, 53, 48, 0.18);
 }
 
 /* Base */
@@ -96,7 +97,6 @@ main > p {
   margin: 0 auto;
   width: 200px;
   height: 200px;
-  border-radius: 50%;
 }
 
 /* Tooltip */
@@ -225,7 +225,7 @@ article pre.shiki .line {
     right: 0;
     bottom: 20px;
     width: 30px;
-    background: linear-gradient(to right, rgba(250, 248, 244, 0), var(--bg));
+    background: linear-gradient(to right, transparent, var(--bg));
     pointer-events: none;
 }
 
@@ -236,7 +236,7 @@ article pre.shiki .line {
     cursor: grab;
 
     scrollbar-width: auto;
-    scrollbar-color: rgba(255, 255, 255, 0.55) rgba(255, 255, 255, 0.08);
+    scrollbar-color: var(--text-tertiary) var(--line);
 }
 
 .media-scroll:active {
@@ -248,19 +248,19 @@ article pre.shiki .line {
 }
 
 .media-scroll::-webkit-scrollbar-track {
-    background: rgba(255, 255, 255, 0.08);
+    background: var(--line);
     border-radius: 999px;
 }
 
 .media-scroll::-webkit-scrollbar-thumb {
-    background-color: rgba(255, 255, 255, 0.55);
+    background-color: var(--text-tertiary);
     border-radius: 999px;
     border: 2px solid transparent;
     background-clip: padding-box;
 }
 
 .media-scroll::-webkit-scrollbar-thumb:hover {
-    background-color: rgba(255, 255, 255, 0.75);
+    background-color: var(--text-secondary);
 }
 
 .media-track {
@@ -347,3 +347,4 @@ article pre.shiki .line {
     gap: 8px;
   }
 }
+

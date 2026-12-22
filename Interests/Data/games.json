@@ -72,12 +72,6 @@
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1293830/header.jpg"
   },
   {
-    "appid": 1551360,
-    "name": "Forza Horizon 5",
-    "playtime_forever": 0,
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/header.jpg"
-  },
-  {
     "appid": 271590,
     "name": "Grand Theft Auto V",
     "playtime_forever": 0,
@@ -130,12 +124,6 @@
     "name": "Life is Strange 2",
     "playtime_forever": 0,
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/532210/header.jpg"
-},
-{
-    "appid": 936790,
-    "name": "Life is Strange: True Colors",
-    "playtime_forever": 0,
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/936790/header.jpg"
 },
 {
     "appid": 960990,
